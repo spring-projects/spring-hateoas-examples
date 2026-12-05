@@ -16,12 +16,6 @@
 
     <dependencies>
         <dependency>
-            <groupId>org.springframework.hateoas.examples</groupId>
-            <artifactId>commons</artifactId>
-            <version>1.0.0.BUILD-SNAPSHOT</version>
-        </dependency>
-
-        <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-data-rest</artifactId>
         </dependency>
